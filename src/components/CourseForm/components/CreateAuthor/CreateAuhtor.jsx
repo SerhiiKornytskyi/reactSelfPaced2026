@@ -3,11 +3,11 @@
 
 // // Module 2. 
 // // * Uncoment component code with imports
-// // * Use this components for aythor creation functionality
+// // * Use this components for author creation functionality
 // // * Pass callback 'onCreateAuthor' from CourseForm.jsx to return author's info {id: string, name: string}
 
 // // Module 3.
-// // Remove 'onCreateAuthor' from props => use 'dispatch' to save new author to the store
+// // Remove 'onCreateAuthor' from props => use 'dispatch' and 'saveAuthor' from 'authorsSlice.js' to save new author to the store
 
 
 

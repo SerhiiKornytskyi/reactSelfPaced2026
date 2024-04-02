@@ -1,7 +1,7 @@
 // Module 1.
 // * figma link: https://www.figma.com/file/m0N0SGLclqUEGR6TUNvyn9/Angular-Fundamentals?type=design&node-id=2905-67147&t=gTZjFcI0d4hheNiz-0
 // * render this component inside 'Courses' component
-// *this component should display single course info:
+// * this component should display single course info:
 //   ** title;
 //   ** description;
 //   ** authors list. Authors' names should be displayed on the one line, add '...' if authors' names do not fit on one line.
@@ -9,12 +9,15 @@
 //   ** creation date (format: dd.mm.yyyy). Create function 'src/helpers/formatCreationDate.js' for date formatting;
 //   ** show course button. Render 'CourseInfo' component with course's data instead of 'Courses' component
 // ** TASK DESCRIPTION ** - https://d17btkcdsmqrmh.cloudfront.net/new-react-fundamentals/docs/module-1/home-task/components#coursecard-component
+// * find course's authors in the 'authorsList' by ids
+// * remove prop 'handleShowCourse' => use 'Link' from 'react-router-dom' instead
 
 // Module 3.
 // * add two new buttons: update and delete'. Use icons from 'src/assets/...'.
 // * remove course from the store by 'delete' button click
 // * no functionality for 'update' button for now
 // ** TASK DESCRIPTION ** - https://d17btkcdsmqrmh.cloudfront.net/new-react-fundamentals/docs/module-3/home-task/components#coursecard-component
+// * remove prop 'authorsList' => use 'getAuthorsSelector' to get authors from store
 
 // Module 4.
 // * show 'delete' and 'update' buttons only for ADMIN user

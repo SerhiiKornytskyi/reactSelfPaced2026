@@ -23,6 +23,7 @@ import styles from "./App.module.css";
 // * rewrite old GET requests /courses/all with 'getCoursesThunk' from 'src/store/thunks/coursesThunk.js' using getCourses service from 'src/services.js'.
 // * rewrite old GET requests /authors/all with 'getAuthorsThunk' from 'src/store/thunks/authorsThunk.js' using getAuthors service from 'src/services.js'.
 // * wrap 'CourseForm' in the 'PrivateRoute' component
+// * get authorized user info by 'user/me' GET request if 'localStorage' contains token
 
 function App() {
   // write your code here

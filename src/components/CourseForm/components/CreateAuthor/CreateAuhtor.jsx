@@ -1,3 +1,16 @@
+// // Module 1.
+// // You don't need this component for Module 1.
+
+// // Module 2. 
+// // * Uncoment component code with imports
+// // * Use this components for aythor creation functionality
+// // * Pass callback 'onCreateAuthor' from CourseForm.jsx to return author's info {id: string, name: string}
+
+// // Module 3.
+// // Remove 'onCreateAuthor' from props => use 'dispatch' to save new author to the store
+
+
+
 // import React from "react";
 // import styles from "./styles.module.css";
 
@@ -5,7 +18,7 @@
 //   // write your code here
 //   return (
 //     <div className={styles.newAuthorContainer}>
-//       <h2>Add author</h2>
+//       <h2>Author Name</h2>
 //       // reuse Input component with data-testid="createAuthorInput" attribute
 //       //reuse Button component with data-testid="createAuthorButton" attribute
 //     </div>

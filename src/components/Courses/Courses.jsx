@@ -8,7 +8,7 @@ import styles from "./styles.module.css";
 // ** TASK DESCRIPTION ** - https://d17btkcdsmqrmh.cloudfront.net/new-react-fundamentals/docs/module-1/home-task/components#courses-component
 // * render EmptyCourseList component when no courses
 // ** TASK DESCRIPTION ** - https://d17btkcdsmqrmh.cloudfront.net/new-react-fundamentals/docs/module-1/home-task/components#emptycourselist-component
-// * map authors to the course inside Courses.jsx component (not inside CourseCard)
+// * DO NOT map authors to the course inside Courses.jsx component (DO it inside CourseCard)
 
 // Module 2:
 // * render this component by route '/courses'

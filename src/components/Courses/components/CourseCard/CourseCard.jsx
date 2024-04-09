@@ -69,7 +69,7 @@ export const CourseCard = ({ course, handleShowCourse, authorsList }) => {
 				reuse Button component for 'Show course' button 
 				reuse Button	component with deleteButtonIcon from 'src/assets' for 'Delete' button
 						with data-testid="deleteCourse" 
-				reuse Link component with editButtonIcon from 'src/assets' for 'Update' button with
+				reuse Button component wrapped with Link from react-router with editButtonIcon from 'src/assets' for 'Update' button with
 						data-testid="updateCourse" 
 			*/}
         </div>

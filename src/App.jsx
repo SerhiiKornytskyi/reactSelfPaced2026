@@ -15,6 +15,7 @@ import styles from "./App.module.css";
 // Module 3:
 // * wrap your App with Redux Provider in src/index.js
 // * remove 'mockedAuthorsList' and 'mockedCoursesList' constants amd import and their use throughout the project
+// * use selector from store/selectors.js to get user token from store
 // * get courses and authors from the server. Use courses/all and authors/all GET requests.
 // * save courses and authors to the store. Use 'setCourses' and 'setAuthors' actions from appropriate slices here 'src/store/slices'
 // ** TASK DESCRIPTION ** - https://d17btkcdsmqrmh.cloudfront.net/new-react-fundamentals/docs/module-3/home-task/components#app-component

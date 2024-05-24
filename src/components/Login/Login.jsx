@@ -9,11 +9,11 @@
 // // * component should have a link to the Registration page (see design)
 // // * save token from API after success login to localStorage.
 // // ** PAY ATTATION ** token should be saved to localStorage inside login handler function after login service responce
-// // ** TASK DESCRIPTION ** - https://d17btkcdsmqrmh.cloudfront.net/new-react-fundamentals/docs/module-2/home-task/components#login-new-component
+// // ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/new-react-fundamentals/docs/module-2/home-task/components#login-new-component
 
 // // Module 3.
 // // * use 'setUserData' from 'userSlice.js' to save user's name, token and email to the store after success login.
-// // ** TASK DESCRIPTION ** - https://d17btkcdsmqrmh.cloudfront.net/new-react-fundamentals/docs/module-3/home-task/components#login-component
+// // ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/new-react-fundamentals/docs/module-3/home-task/components#login-component
 
 // // Module 4. 
 // // * use 'setUserData' from 'userSlice.js' to add user's data to store. (DO NOT use 'user/me' [GET] request)

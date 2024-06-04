@@ -10,6 +10,8 @@
 //   ** show course button. Render 'CourseInfo' component with course's data instead of 'Courses' component
 // ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/new-react-fundamentals/docs/module-1/home-task/components#coursecard-component
 // * find course's authors in the 'authorsList' by ids
+
+// Module 2.
 // * remove prop 'handleShowCourse' => use 'Link' from 'react-router-dom' instead
 
 // Module 3.

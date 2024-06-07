@@ -34,7 +34,8 @@
     "eslint": "eslint --ext .js --ext .jsx src",
     "eslint:fix": "eslint --fix --ext .js --ext .jsx src --max-warnings=0",
     "prepare": "husky install",
-    "prepublish": "npm run eslint:fix"
+    "prepublish": "npm run eslint:fix",
+    "postinstall": "husky install"
   },
   "eslintConfig": {
     "extends": [

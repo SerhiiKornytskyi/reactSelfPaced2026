@@ -8,7 +8,7 @@
 //   ** duration (format: hh:mm + 'hours'). Create function 'src/helpers/getCourseDuration.js' for duration mapping;
 //   ** creation date (format: dd.mm.yyyy). Create function 'src/helpers/formatCreationDate.js' for date formatting;
 //   ** show course button. Render 'CourseInfo' component with course's data instead of 'Courses' component
-// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/new-react-fundamentals/docs/module-1/home-task/components#coursecard-component
+// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/react-fundamentals/docs/module-1/home-task/components#coursecard-component
 // * find course's authors in the 'authorsList' by ids
 
 // Module 2.
@@ -18,14 +18,14 @@
 // * add two new buttons: update and delete'. Use icons from 'src/assets/...'.
 // * remove course from the store by 'delete' button click
 // * no functionality for 'update' button for now
-// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/new-react-fundamentals/docs/module-3/home-task/components#coursecard-component
+// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/react-fundamentals/docs/module-3/home-task/components#coursecard-component
 // * remove prop 'authorsList' => use 'getAuthorsSelector' to get authors from store
 
 // Module 4.
 // * show 'delete' and 'update' buttons only for ADMIN user
 // * make delete request by 'delete' button click
 // * use 'deleteCourseService' from 'src/services.js' and 'deleteCourseThunk' thunk from 'src/store/thinks/coursesThunk.js'
-// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/new-react-fundamentals/docs/module-4/home-task/components#coursecard-component
+// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/react-fundamentals/docs/module-4/home-task/components#coursecard-component
 
 // Module 5:
 // * proposed cases for unit tests:

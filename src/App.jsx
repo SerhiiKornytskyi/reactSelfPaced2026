@@ -1,5 +1,4 @@
 import React from "react";
-
 import styles from "./App.module.css";
 
 // Module 1:
@@ -9,16 +8,17 @@ import styles from "./App.module.css";
 
 // Module 2:
 // * use mockedAuthorsList and mockedCoursesList mocked data
-// * wrap your App with BrowserRouter in src/index.js
-// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/new-react-fundamentals/docs/module-2/home-task/components#add-the-router-to-the-app-component
+// * import Routes and Route from 'react-router-dom'
+// * Add Routes to the container div (do not include Header to the Routes since header will not be changed with pages)
+// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/react-fundamentals/docs/module-2/home-task/components#add-the-router-to-the-app-component
 
 // Module 3:
-// * wrap your App with Redux Provider in src/index.js
+// * the App component and BrowserRouter components should be wrapped with Redux 'Provider' in src/index.js
 // * remove 'mockedAuthorsList' and 'mockedCoursesList' constants amd import and their use throughout the project
 // * use selector from store/selectors.js to get user token from store
 // * get courses and authors from the server. Use courses/all and authors/all GET requests.
 // * save courses and authors to the store. Use 'setCourses' and 'setAuthors' actions from appropriate slices here 'src/store/slices'
-// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/new-react-fundamentals/docs/module-3/home-task/components#app-component
+// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/react-fundamentals/docs/module-3/home-task/components#app-component
 
 // Module 4:
 // * rewrite old GET requests /courses/all with 'getCoursesThunk' from 'src/store/thunks/coursesThunk.js' using getCourses service from 'src/services.js'.

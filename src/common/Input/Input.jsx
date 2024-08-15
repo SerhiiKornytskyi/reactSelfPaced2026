@@ -1,5 +1,5 @@
 // Module 1.
-// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/new-react-fundamentals/docs/module-1/home-task/components#create-input-component
+// ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/react-fundamentals/docs/module-1/home-task/components#create-input-component
 
 import React from "react";
 

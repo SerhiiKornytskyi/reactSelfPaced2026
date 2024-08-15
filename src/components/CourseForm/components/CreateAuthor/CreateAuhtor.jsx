@@ -1,9 +1,9 @@
 // // Module 1.
 // // You don't need this component for Module 1.
 
-// // Module 2. 
-// // * Uncoment component code with imports
-// // * Use this components for author creation functionality
+// // Module 2.
+// // * Uncomment component code with imports
+// // * Use this component for author creation functionality
 // // * Pass callback 'onCreateAuthor' from CourseForm.jsx to return author's info {id: string, name: string}
 
 // // Module 3.

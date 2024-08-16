@@ -5,9 +5,12 @@ import styles from "./App.module.css";
 // * use mockedAuthorsList and mockedCoursesList mocked data
 // * add next components to the App component: Header, Courses and CourseInfo
 // * pass 'mockedAuthorsList' and 'mockedCoursesList' to the Courses and CourseInfo components
+// * use hook useState for saving selected courseId [showCourseId, handleShowCourse]
 
 // Module 2:
 // * use mockedAuthorsList and mockedCoursesList mocked data
+// * remove useState for selected courseId
+// * use hook useState for storing list of courses and authors 
 // * import Routes and Route from 'react-router-dom'
 // * Add Routes to the container div (do not include Header to the Routes since header will not be changed with pages)
 // ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/react-fundamentals/docs/module-2/home-task/components#add-the-router-to-the-app-component

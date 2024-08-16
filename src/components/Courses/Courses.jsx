@@ -19,7 +19,7 @@ import styles from "./styles.module.css";
 // Module 3:
 // * stop using mocked courses and authors data
 // * delete props 'coursesList' and 'authorsList'
-// * use useSelector to get courses and authors from the store. Use selectors...
+// * use useSelector to get courses and authors from the store
 // ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/react-fundamentals/docs/module-3/home-task/components#courses-component
 
 // Module 4:

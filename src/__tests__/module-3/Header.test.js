@@ -7,12 +7,12 @@ import { Provider } from "react-redux";
 import { removeUserData } from "../../store/slices/userSlice";
 
 const mockStore = configureMockStore();
-const getStore = (token = "", isAuth) =>
+const getStore = (token = "") =>
   mockStore({
     user: {
       token,
       name: "User Name",
-      isAuth,
+      isAuth: !!token,
     },
   });
 jest.mock("react-router-dom", () => ({

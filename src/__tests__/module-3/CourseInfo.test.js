@@ -48,6 +48,8 @@ const store = mockStore({
   ],
   user: {
     name: "Den",
+    isAuth: true,
+    token: "test token",
   },
 });
 const useParamsResponse = { courseId: "1" };

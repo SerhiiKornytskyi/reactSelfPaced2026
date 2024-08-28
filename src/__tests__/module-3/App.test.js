@@ -55,6 +55,7 @@ const getStore = (token = "") =>
     user: {
       token,
       name: "Den",
+      isAuth: !!token,
     },
   });
 

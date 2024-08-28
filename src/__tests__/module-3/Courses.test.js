@@ -46,6 +46,8 @@ const store = mockStore({
   ],
   user: {
     name: "userName",
+    isAuth: true,
+    token: "test token",
   },
 });
 

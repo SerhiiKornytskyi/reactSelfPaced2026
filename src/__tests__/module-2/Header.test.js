@@ -23,7 +23,7 @@ describe("Header component", () => {
       </MemoryRouter>
     );
 
-    const logoutButtonElement = screen.getByRole("button");
+    const logoutButtonElement = screen.queryByRole("button");
 
     expect(logoutButtonElement).not.toBeInTheDocument();
   });

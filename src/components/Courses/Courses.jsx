@@ -13,7 +13,7 @@ import styles from "./styles.module.css";
 // Module 2:
 // * render this component by route '/courses'
 // * navigate to this component if 'localStorage' contains user's token
-// * navigate to the route courses/add by clicking Add New Course button.
+// * navigate to the route courses/add by clicking 'Add New Course' button, use 'Link' component from 'react-router-dom'
 // ** TASK DESCRIPTION ** - https://ebook.learn.epam.com/react-fundamentals/docs/module-2/home-task/components#courses
 
 // Module 3:

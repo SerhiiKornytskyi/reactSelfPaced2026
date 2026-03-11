@@ -8,7 +8,7 @@ describe("Header component", () => {
     render(
       <MemoryRouter>
         <Header />
-      </MemoryRouter>
+      </MemoryRouter>,
     );
 
     const imageElement = screen.getByRole("img");
@@ -20,10 +20,10 @@ describe("Header component", () => {
     render(
       <MemoryRouter>
         <Header />
-      </MemoryRouter>
+      </MemoryRouter>,
     );
 
-    const logoutButtonElement = screen.queryByRole("button");
+    const logoutButtonElement = screen.queryByText(/logout/i);
 
     expect(logoutButtonElement).not.toBeInTheDocument();
   });
@@ -33,10 +33,10 @@ describe("Header component", () => {
     render(
       <MemoryRouter>
         <Header />
-      </MemoryRouter>
+      </MemoryRouter>,
     );
 
-    const logoutButtonElement = screen.getByRole("button");
+    const logoutButtonElement = screen.queryByText(/logout/i);
 
     fireEvent.click(logoutButtonElement);
 

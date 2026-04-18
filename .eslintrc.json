@@ -39,6 +39,7 @@
                 "warningsAsErrors": true
             }
         ],
-        "no-duplicate-imports": "error"
+        "no-duplicate-imports": "error",
+        "react/jsx-uses-react": "warn"
     }
 }

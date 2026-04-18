@@ -8,7 +8,7 @@ describe("Header component", () => {
     render(
       <MemoryRouter>
         <Header />
-      </MemoryRouter>,
+      </MemoryRouter>
     );
 
     const imageElement = screen.getByRole("img");
@@ -20,7 +20,7 @@ describe("Header component", () => {
     render(
       <MemoryRouter>
         <Header />
-      </MemoryRouter>,
+      </MemoryRouter>
     );
 
     const logoutButtonElement = screen.queryByText(/logout/i);
@@ -33,7 +33,7 @@ describe("Header component", () => {
     render(
       <MemoryRouter>
         <Header />
-      </MemoryRouter>,
+      </MemoryRouter>
     );
 
     const logoutButtonElement = screen.queryByText(/logout/i);

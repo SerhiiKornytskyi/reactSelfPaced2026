@@ -24,7 +24,7 @@
 
 import React from "react";
 
-import { formatCreationDate, getCourseDuration } from "../../helpers";
+// import { formatCreationDate, getCourseDuration } from "../../helpers";
 
 import styles from "./styles.module.css";
 

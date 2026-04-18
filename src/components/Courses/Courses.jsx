@@ -41,9 +41,9 @@ export const Courses = ({ coursesList, authorsList, handleShowCourse }) => {
   return (
     <>
       <div className={styles.panel}>
-        // reuse Button component for 'ADD NEW COURSE' button
+        {/* reuse Button component for 'ADD NEW COURSE' button */}
       </div>
-      // use '.map' array method to render all courses. Use CourseCard component
+      {/* use '.map' array method to render all courses. Use CourseCard component */}
     </>
   );
 };

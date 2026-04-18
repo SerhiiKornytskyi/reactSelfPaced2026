@@ -61,14 +61,14 @@ export const CourseInfo = ({
           <div>
             <b>Authors</b>
             <ul className={styles.authorsList}>
-              //use '.map' to render authors list with 'li' tag
+              {/* use '.map' to render authors list with 'li' tag */}
             </ul>
           </div>
         </div>
       </div>
-      // Module 1: reuse Button component for 'onBack' functionality // Module
-      2: use 'react-router-dom' 'Link' component for button 'Back' and remove
-      'onBack' prop
+      {/* Module 1: reuse Button component for 'onBack' functionality
+      Module 2: use 'react-router-dom' 'Link' component for button 'Back' and remove
+      'onBack' prop */}
     </div>
   );
 };

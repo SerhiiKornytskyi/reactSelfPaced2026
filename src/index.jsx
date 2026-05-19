@@ -1,7 +1,6 @@
-import React from "react";
-import ReactDOM from "react-dom";
-import App from "./App";
+import { createRoot } from "react-dom/client";
 import "./index.css";
+import App from "./App";
 
 // Module 2:
 // * import BrowserRouter from 'react-router-dom'
@@ -11,5 +10,4 @@ import "./index.css";
 // * import Provider from 'react-redux'
 // * wrap your App + Browser with Redux Provider in src/index.js
 
-const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(<App />);
+createRoot(document.getElementById("root")).render(<App />);

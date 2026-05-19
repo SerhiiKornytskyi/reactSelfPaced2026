@@ -4,14 +4,14 @@ import { BrowserRouter as Router } from "react-router-dom";
 import { fireEvent, render, screen } from "@testing-library/react";
 import configureMockStore from "redux-mock-store";
 import { CourseCard } from "../../components/Courses/components/CourseCard";
-import thunk from "redux-thunk";
+import thunkOld, { thunk } from "redux-thunk";
 import { deleteCourseThunk } from "../../store/thunks/coursesThunk";
 
 jest.mock("../../store/thunks/coursesThunk", () => ({
   deleteCourseThunk: jest.fn(),
 }));
 
-const middlewares = [thunk];
+const middlewares = [thunkOld || thunk];
 const mockStore = configureMockStore(middlewares);
 const courses = [
   {

@@ -94,7 +94,6 @@ describe("App", () => {
 
   test('should render Login component when "token" is not present in localStorage and route "/"', () => {
     localStorage.removeItem("token");
-    console.log(555555, thunkOld, )
     render(
       <Provider store={store}>
         <MemoryRouter initialEntries={["/"]}>

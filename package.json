@@ -15,11 +15,10 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "prepare": "husky install",
-    "prepublish": "npm run eslint:fix",
-    "postinstall": "husky install",
+    "prepare": "husky",
+    "prepublishOnly": "npm run eslint:fix",
     "eslint": "eslint --ext .js --ext .jsx --ext .ts --ext .tsx src",
-    "eslint:fix": "eslint --ext .js --ext .jsx --ext .ts --ext .tsx src --max-warnings=0"
+    "eslint:fix": "eslint --fix --ext .js --ext .jsx --ext .ts --ext .tsx src --max-warnings=0"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.11.2",

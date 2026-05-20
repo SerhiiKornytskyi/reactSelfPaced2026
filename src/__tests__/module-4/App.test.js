@@ -4,7 +4,7 @@ import { MemoryRouter } from "react-router-dom";
 import App from "../../App";
 import { Provider } from "react-redux";
 import configureMockStore from "redux-mock-store";
-import thunk from "redux-thunk";
+import thunkOld, { thunk } from "redux-thunk";
 import {
   deleteCourseThunk,
   getCoursesThunk,
@@ -61,7 +61,7 @@ const authors = [
   },
 ];
 
-const mockStore = configureMockStore([thunk]);
+const mockStore = configureMockStore([thunkOld || thunk]);
 
 const store = mockStore({
   authors,

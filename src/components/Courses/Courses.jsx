@@ -1,6 +1,10 @@
 import React from "react";
 
 import styles from "./styles.module.css";
+import { Button } from "../../common";
+import { CourseCard } from "./components/CourseCard";
+import { EmptyCourseList } from "./components/EmptyCourseList";
+import { SearchBar } from "../SearchBar/SearchBar ";
 
 // Module 1:
 // * render list of components using 'CourseCard' component for each course
@@ -35,15 +39,35 @@ import styles from "./styles.module.css";
 export const Courses = ({ coursesList, authorsList, handleShowCourse }) => {
   // write your code here
 
+  const addCourse = () => {
+    console.log("Add course clicked!");
+  }
+
   // for EmptyCourseList component container use data-testid="emptyContainer" attribute
   // for button in EmptyCourseList component add data-testid="addCourse" attribute
 
   return (
     <>
-      <div className={styles.panel}>
-        {/* reuse Button component for 'ADD NEW COURSE' button */}
+      <div className={styles.coursesContainer}>
+        <SearchBar />
+        {!coursesList.length || coursesList.length == 0 ? (
+          <div className={styles.coursesList}>
+            <EmptyCourseList data-testid="emptyContainer" addCourse={addCourse} />
+          </div>
+        ) : (
+          <div className={styles.coursesList}>
+            {coursesList.map((course) => (
+              <CourseCard key={course.id} course={course} authorsList={authorsList} handleShowCourse={handleShowCourse} />
+            ))}
+            {
+              <div className={styles.panelCenter}>
+                <Button buttonText="ADD NEW COURSE" handleClick={addCourse} data-testid="addCourse" />
+              </div>
+            }
+          </div>
+        )}
       </div>
-      {/* use '.map' array method to render all courses. Use CourseCard component */}
+     
     </>
   );
 };

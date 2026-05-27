@@ -1,5 +1,8 @@
 import React from "react";
 import styles from "./App.module.css";
+import { Header } from "./components/Header/Header";
+import { CourseInfo, Courses } from "./components";
+import {mockedCoursesList, mockedAuthorsList} from "./constants.js";
 
 // Module 1:
 // * use mockedAuthorsList and mockedCoursesList mocked data
@@ -31,11 +34,17 @@ import styles from "./App.module.css";
 
 function App() {
   // write your code here
+  const onBack = () => {
+    console.log("Back button clicked!");
+  }
 
   return (
     <div className={styles.wrapper}>
-      {/* place Header component */}
-      <div className={styles.container}>{/* place other components */}</div>
+      <Header />
+      <div className={styles.container}>
+        <Courses coursesList={mockedCoursesList} authorsList={mockedAuthorsList} />
+        <CourseInfo coursesList={mockedCoursesList} authorsList={mockedAuthorsList} onBack={onBack} showCourseId={mockedCoursesList[0]?.id} />
+      </div>
     </div>
   );
 }

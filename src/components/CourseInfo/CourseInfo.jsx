@@ -24,9 +24,10 @@
 
 import React from "react";
 
-// import { formatCreationDate, getCourseDuration } from "../../helpers";
-
+import { formatCreationDate, getCourseDuration } from "../../helpers";
 import styles from "./styles.module.css";
+
+import { Button } from "../../common";
 
 // props description
 // * 'coursesList' - list of all courses. You need it to get chosen course from the list
@@ -40,28 +41,36 @@ export const CourseInfo = ({
 }) => {
   // write your code here
 
+  const getCourseById = (id) => coursesList.find((course) => course.id === id);
+
   return (
     <div className={styles.container} data-testid="courseInfo">
-      <h1>Course title</h1>
+      <h1>{getCourseById(showCourseId)?.title}</h1>
       <div className={styles.courseInfo}>
-        <p className={styles.description}>Course description</p>
+        <p className={styles.description}>{getCourseById(showCourseId)?.description}</p>
         <div>
           <p>
             <b>ID: </b>
-            id
+            {showCourseId}
           </p>
           <p>
             <b>Duration: </b>
-            duration (use getCourseDuration)
+            {getCourseDuration(getCourseById(showCourseId)?.duration)}
           </p>
           <p>
             <b>Created: </b>
-            creation date (use formatCreationDate)
+            {formatCreationDate(getCourseById(showCourseId)?.creationDate)}
           </p>
           <div>
             <b>Authors</b>
             <ul className={styles.authorsList}>
               {/* use '.map' to render authors list with 'li' tag */}
+              {
+                getCourseById(showCourseId)?.authors?.map((authorId) => {
+                  const author = authorsList.find((a) => a.id === authorId);
+                  return author ? <li key={author.id}>{author.name}</li> : null;
+                })
+              }
             </ul>
           </div>
         </div>
@@ -69,6 +78,7 @@ export const CourseInfo = ({
       {/* Module 1: reuse Button component for 'onBack' functionality
       Module 2: use 'react-router-dom' 'Link' component for button 'Back' and remove
       'onBack' prop */}
+      <Button handleClick={onBack} data-testid="backButton" buttonText="back" />
     </div>
   );
 };

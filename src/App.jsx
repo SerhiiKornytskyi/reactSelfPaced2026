@@ -4,7 +4,7 @@ import { Header } from "./components/Header/Header";
 import { CourseInfo, Courses } from "./components";
 import {mockedCoursesList, mockedAuthorsList} from "./constants.js";
 
-// Module 1:
+// Module 1: done !
 // * use mockedAuthorsList and mockedCoursesList mocked data
 // * add next components to the App component: Header, Courses and CourseInfo
 // * pass 'mockedAuthorsList' and 'mockedCoursesList' to the Courses and CourseInfo components

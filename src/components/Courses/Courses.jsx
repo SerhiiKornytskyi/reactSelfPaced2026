@@ -1,4 +1,4 @@
-import React from "react";
+import React, {useEffect, useState} from "react";
 
 import styles from "./styles.module.css";
 import { Button } from "../../common";
@@ -39,8 +39,24 @@ import { SearchBar } from "../SearchBar/SearchBar ";
 export const Courses = ({ coursesList, authorsList, handleShowCourse }) => {
   // write your code here
 
+  const [coursesListLocal, setCourses] = useState(coursesList);
+
+  useEffect(() => {
+    setCourses(coursesList);
+  }, [coursesList]);
+
+
   const addCourse = () => {
     console.log("Add course clicked!");
+  }
+
+  const onSearch = (searchTerm) => {
+    if (!searchTerm) {
+      setCourses(coursesList);
+      return;
+    }
+    setCourses(coursesListLocal.filter(course => course.title.toLowerCase().includes(searchTerm.toLowerCase() ||
+     course.id.toLowerCase().includes(searchTerm.toLowerCase()))));
   }
 
   // for EmptyCourseList component container use data-testid="emptyContainer" attribute
@@ -49,14 +65,16 @@ export const Courses = ({ coursesList, authorsList, handleShowCourse }) => {
   return (
     <>
       <div className={styles.coursesContainer}>
-        <SearchBar />
-        {!coursesList.length || coursesList.length == 0 ? (
+        <div>
+          <SearchBar onSearch={onSearch} />
+        </div>
+        {!coursesListLocal.length || coursesListLocal.length == 0 ? (
           <div className={styles.coursesList}>
             <EmptyCourseList data-testid="emptyContainer" addCourse={addCourse} />
           </div>
         ) : (
           <div className={styles.coursesList}>
-            {coursesList.map((course) => (
+            {coursesListLocal.map((course) => (
               <CourseCard key={course.id} course={course} authorsList={authorsList} handleShowCourse={handleShowCourse} />
             ))}
             {
